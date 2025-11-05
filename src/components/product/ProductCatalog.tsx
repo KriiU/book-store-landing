@@ -208,7 +208,7 @@ const ProductCatalog: React.FC = () => {
 
   return (
     <section id="catalog" className="py-5" style={{
-      backgroundImage: 'url(/hero2.png)',
+      backgroundImage: 'url(/images/hero2.png)',
       backgroundSize: 'cover',
       backgroundPosition: 'center',
       backgroundRepeat: 'no-repeat',
