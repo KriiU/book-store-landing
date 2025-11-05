@@ -1,0 +1,26 @@
+/* Minimal custom styles - using Bootstrap 5 for all styling */
+
+/* Add padding-top for fixed navbar */
+body {
+  padding-top: 80px;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hover transition for cards */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Smooth opacity transition for overlay */
+.position-absolute[style*="opacity"] {
+  transition: opacity 0.3s ease;
+}

@@ -1,46 +1,83 @@
-# Getting Started with Create React App
+# Книжный Дом
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Pet-проект лендинга интернет-магазина книг с полноценной логикой корзины и каталога товаров.
 
-## Available Scripts
+## Описание
 
-In the project directory, you can run:
+Одностраничный сайт для книжного магазина, реализованный на React + TypeScript. Проект включает в себя каталог товаров с интеграцией API, корзину покупок, адаптивный дизайн.
 
-### `npm start`
+## Функциональность
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+- **Каталог товаров** — отображение книг из API (mockapi.io) с фильтрацией и поиском
+- **Корзина покупок** — добавление/удаление товаров, изменение количества, подсчет общей суммы
+- **Модальные окна** — просмотр детальной информации о товаре и управление корзиной
+- **Адаптивный дизайн** — корректное отображение на всех устройствах (мобильные, планшеты, десктопы)
+- **Анимации** — плавные переходы и эффекты при взаимодействии с элементами
+- **Активное меню** — автоматическое выделение текущей секции при скролле
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## Технологии
 
-### `npm test`
+- **React 19** — библиотека для создания пользовательских интерфейсов
+- **TypeScript** — типизированный JavaScript
+- **Bootstrap 5** — CSS-фреймворк для адаптивной верстки
+- **Font Awesome** — иконки
+- **Context API** — управление состоянием корзины
+- **MockAPI** — внешний API для получения данных о товарах
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Структура проекта
 
-### `npm run build`
+```
+src/
+├── components/
+│   ├── header/          # Шапка сайта с навигацией
+│   ├── hero/            # Главный баннер с анимациями
+│   ├── sections/        # Секции: О нас, Статистика, Контакты
+│   ├── product/         # Каталог товаров и корзина
+│   └── footer/          # Подвал сайта
+├── context/             # Контекст для управления корзиной
+├── services/            # API сервис для работы с данными
+└── styles/              # Глобальные стили и темы
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Установка и запуск
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+1. Клонируйте репозиторий:
+```bash
+git clone <your-repo-url>
+cd landing-app
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+2. Установите зависимости:
+```bash
+npm install
+```
 
-### `npm run eject`
+3. Запустите проект в режиме разработки:
+```bash
+npm start
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+4. Соберите проект для продакшена:
+```bash
+npm run build
+```
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Особенности реализации
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+- **Управление состоянием**: Context API для глобального состояния корзины
+- **API интеграция**: Загрузка товаров из внешнего API с обработкой ошибок
+- **Оптимизация**: Мемоизация компонентов и колбэков для улучшения производительности
+- **Адаптивность**: Использование clamp() для плавной адаптации размеров под разные экраны
+- **UX**: Плавные анимации, визуальная обратная связь при взаимодействии
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+## Права использования
 
-## Learn More
+Проект находится в открытом доступе. Вы можете использовать код для изучения, модификации и создания собственных проектов.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Автор
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+**kriiu** — [Портфолио](https://kriiudev.vercel.app/)
+
+---
+
+Создано с использованием React + TypeScript + Bootstrap
